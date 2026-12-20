@@ -98,4 +98,4 @@ make build
 
 ## License
 
-starlette-i18n is distributed under the Apache License 2.0. Report vulnerabilities through the [security policy](https://github.com/bigbag/starlette-i18n/security/policy).
+starlette-i18n is distributed under [MITNC-1.0](LICENSE). Report vulnerabilities through the [security policy](https://github.com/bigbag/starlette-i18n/security/policy).

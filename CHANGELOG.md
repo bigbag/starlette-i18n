@@ -1,5 +1,9 @@
 # Changelog
 
+## 3.2.1 (2026-12-20)
+
+* Change the project license to MITNC-1.0.
+
 ## 3.2.0 (2026-11-15)
 
 * Bump httpx2 from 2.10.0 to 2.12.0 (#21) [dependabot[bot]]

@@ -19,7 +19,9 @@ def test_public_api_exports_are_importable() -> None:
     assert ngettext is not None
 
 
-def test_release_version_is_3() -> None:
+def test_release_version_matches_metadata() -> None:
+    from importlib.metadata import version
+
     import starlette_i18n
 
-    assert starlette_i18n.__version__ == "3.0.0"
+    assert starlette_i18n.__version__ == version("starlette-i18n")

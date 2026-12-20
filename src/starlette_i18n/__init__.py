@@ -6,7 +6,7 @@ from .locale import Locale
 from .middleware import LocaleMiddleware
 from .translation import gettext, gettext_lazy, ngettext
 
-__version__ = "3.0.0"
+__version__ = "3.2.1"
 
 __all__ = [
     "Locale",
